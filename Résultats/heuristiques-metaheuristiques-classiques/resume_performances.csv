@@ -1,0 +1,6 @@
+approche,PFinal_moyenne,temps_moyenne
+GRASP,285.0,0.978
+Heuristique constructive,445.0,0.0
+Heuristique constructive randomisée,225.0,0.002
+Recherche locale best improvement,445.0,0.252
+tabou,445.0,0.282

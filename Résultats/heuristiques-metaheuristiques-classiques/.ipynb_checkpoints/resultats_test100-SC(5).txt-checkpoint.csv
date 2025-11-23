@@ -1,0 +1,6 @@
+instance,approche,PFinal,temps(s)
+test100-SC(5).txt,Heuristique constructive,205.0,0.0
+test100-SC(5).txt,Recherche locale best improvement,211.0,0.008
+test100-SC(5).txt,Heuristique constructive randomisée,168.0,0.0
+test100-SC(5).txt,GRASP,191.0,0.039
+test100-SC(5).txt,tabou,211.0,0.215
